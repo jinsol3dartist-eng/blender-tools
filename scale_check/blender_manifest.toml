@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+
+id = "scale_check"
+version = "1.0.0"
+name = "Scale Check"
+tagline = "See real-world size in the viewport and add a human reference"
+maintainer = "Jinsol"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["3D View", "Object"]

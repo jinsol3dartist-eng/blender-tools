@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+
+id = "scene_tidy"
+version = "1.0.0"
+name = "Scene Tidy"
+tagline = "One-click rename, organize by type and purge unused materials"
+maintainer = "Jinsol"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Object", "Scene"]
